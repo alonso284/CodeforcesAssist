@@ -1,0 +1,818 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1381CFC82F9B196E00ED50E1 /* CodeforcesAssist Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1381CFC72F9B196E00ED50E1 /* CodeforcesAssist Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		1381D07E2F9BA3B300ED50E1 /* Codeforces in Frameworks */ = {isa = PBXBuildFile; productRef = 13A1B0032FA9E00000000003 /* Codeforces */; };
+		1381D07F2F9BA3B300ED50E1 /* Codeforces in Frameworks */ = {isa = PBXBuildFile; productRef = 13A1B0022FA9E00000000002 /* Codeforces */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1381CFB22F9B196E00ED50E1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1381CF8F2F9B196D00ED50E1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1381CF962F9B196D00ED50E1;
+			remoteInfo = CodeforcesAssist;
+		};
+		1381CFBC2F9B196E00ED50E1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1381CF8F2F9B196D00ED50E1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1381CF962F9B196D00ED50E1;
+			remoteInfo = CodeforcesAssist;
+		};
+		1381CFC92F9B196E00ED50E1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1381CF8F2F9B196D00ED50E1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1381CFC62F9B196E00ED50E1;
+			remoteInfo = "CodeforcesAssist Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1381CFE62F9B196E00ED50E1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				1381CFC82F9B196E00ED50E1 /* CodeforcesAssist Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1381CF972F9B196D00ED50E1 /* CodeforcesAssist.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CodeforcesAssist.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1381CFB12F9B196E00ED50E1 /* CodeforcesAssistTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CodeforcesAssistTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1381CFBB2F9B196E00ED50E1 /* CodeforcesAssistUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CodeforcesAssistUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1381CFC72F9B196E00ED50E1 /* CodeforcesAssist Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "CodeforcesAssist Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		1381CFE02F9B196E00ED50E1 /* Exceptions for "CodeforcesAssist Extension" folder in "CodeforcesAssist Extension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1381CFC62F9B196E00ED50E1 /* CodeforcesAssist Extension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1381CF992F9B196D00ED50E1 /* CodeforcesAssist */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CodeforcesAssist;
+			sourceTree = "<group>";
+		};
+		1381CFB42F9B196E00ED50E1 /* CodeforcesAssistTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CodeforcesAssistTests;
+			sourceTree = "<group>";
+		};
+		1381CFBE2F9B196E00ED50E1 /* CodeforcesAssistUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CodeforcesAssistUITests;
+			sourceTree = "<group>";
+		};
+		1381CFCB2F9B196E00ED50E1 /* CodeforcesAssist Extension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1381CFE02F9B196E00ED50E1 /* Exceptions for "CodeforcesAssist Extension" folder in "CodeforcesAssist Extension" target */,
+			);
+			explicitFolders = (
+				Resources/_locales,
+				Resources/images,
+			);
+			path = "CodeforcesAssist Extension";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1381CF942F9B196D00ED50E1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1381D07F2F9BA3B300ED50E1 /* Codeforces in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1381CFAE2F9B196E00ED50E1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1381CFB82F9B196E00ED50E1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1381CFC42F9B196E00ED50E1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1381D07E2F9BA3B300ED50E1 /* Codeforces in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1381CF8E2F9B196D00ED50E1 = {
+			isa = PBXGroup;
+			children = (
+				1381CF992F9B196D00ED50E1 /* CodeforcesAssist */,
+				1381CFB42F9B196E00ED50E1 /* CodeforcesAssistTests */,
+				1381CFBE2F9B196E00ED50E1 /* CodeforcesAssistUITests */,
+				1381CFCB2F9B196E00ED50E1 /* CodeforcesAssist Extension */,
+				1381CF982F9B196D00ED50E1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1381CF982F9B196D00ED50E1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1381CF972F9B196D00ED50E1 /* CodeforcesAssist.app */,
+				1381CFB12F9B196E00ED50E1 /* CodeforcesAssistTests.xctest */,
+				1381CFBB2F9B196E00ED50E1 /* CodeforcesAssistUITests.xctest */,
+				1381CFC72F9B196E00ED50E1 /* CodeforcesAssist Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1381CF962F9B196D00ED50E1 /* CodeforcesAssist */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1381CFE72F9B196E00ED50E1 /* Build configuration list for PBXNativeTarget "CodeforcesAssist" */;
+			buildPhases = (
+				1381CF932F9B196D00ED50E1 /* Sources */,
+				1381CF942F9B196D00ED50E1 /* Frameworks */,
+				1381CF952F9B196D00ED50E1 /* Resources */,
+				1381CFE62F9B196E00ED50E1 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1381CFCA2F9B196E00ED50E1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1381CF992F9B196D00ED50E1 /* CodeforcesAssist */,
+			);
+			name = CodeforcesAssist;
+			packageProductDependencies = (
+				13A1B0022FA9E00000000002 /* Codeforces */,
+			);
+			productName = CodeforcesAssist;
+			productReference = 1381CF972F9B196D00ED50E1 /* CodeforcesAssist.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1381CFB02F9B196E00ED50E1 /* CodeforcesAssistTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1381CFEA2F9B196E00ED50E1 /* Build configuration list for PBXNativeTarget "CodeforcesAssistTests" */;
+			buildPhases = (
+				1381CFAD2F9B196E00ED50E1 /* Sources */,
+				1381CFAE2F9B196E00ED50E1 /* Frameworks */,
+				1381CFAF2F9B196E00ED50E1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1381CFB32F9B196E00ED50E1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1381CFB42F9B196E00ED50E1 /* CodeforcesAssistTests */,
+			);
+			name = CodeforcesAssistTests;
+			packageProductDependencies = (
+			);
+			productName = CodeforcesAssistTests;
+			productReference = 1381CFB12F9B196E00ED50E1 /* CodeforcesAssistTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		1381CFBA2F9B196E00ED50E1 /* CodeforcesAssistUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1381CFED2F9B196E00ED50E1 /* Build configuration list for PBXNativeTarget "CodeforcesAssistUITests" */;
+			buildPhases = (
+				1381CFB72F9B196E00ED50E1 /* Sources */,
+				1381CFB82F9B196E00ED50E1 /* Frameworks */,
+				1381CFB92F9B196E00ED50E1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1381CFBD2F9B196E00ED50E1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1381CFBE2F9B196E00ED50E1 /* CodeforcesAssistUITests */,
+			);
+			name = CodeforcesAssistUITests;
+			packageProductDependencies = (
+			);
+			productName = CodeforcesAssistUITests;
+			productReference = 1381CFBB2F9B196E00ED50E1 /* CodeforcesAssistUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		1381CFC62F9B196E00ED50E1 /* CodeforcesAssist Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1381CFE12F9B196E00ED50E1 /* Build configuration list for PBXNativeTarget "CodeforcesAssist Extension" */;
+			buildPhases = (
+				1381CFC32F9B196E00ED50E1 /* Sources */,
+				1381CFC42F9B196E00ED50E1 /* Frameworks */,
+				1381CFC52F9B196E00ED50E1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1381CFCB2F9B196E00ED50E1 /* CodeforcesAssist Extension */,
+			);
+			name = "CodeforcesAssist Extension";
+			packageProductDependencies = (
+				13A1B0032FA9E00000000003 /* Codeforces */,
+			);
+			productName = "CodeforcesAssist Extension";
+			productReference = 1381CFC72F9B196E00ED50E1 /* CodeforcesAssist Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1381CF8F2F9B196D00ED50E1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					1381CF962F9B196D00ED50E1 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					1381CFB02F9B196E00ED50E1 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 1381CF962F9B196D00ED50E1;
+					};
+					1381CFBA2F9B196E00ED50E1 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 1381CF962F9B196D00ED50E1;
+					};
+					1381CFC62F9B196E00ED50E1 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 1381CF922F9B196D00ED50E1 /* Build configuration list for PBXProject "CodeforcesAssist" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1381CF8E2F9B196D00ED50E1;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				13A1B0012FA9E00000000001 /* XCRemoteSwiftPackageReference "CodeforcesSwiftSDK" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1381CF982F9B196D00ED50E1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1381CF962F9B196D00ED50E1 /* CodeforcesAssist */,
+				1381CFB02F9B196E00ED50E1 /* CodeforcesAssistTests */,
+				1381CFBA2F9B196E00ED50E1 /* CodeforcesAssistUITests */,
+				1381CFC62F9B196E00ED50E1 /* CodeforcesAssist Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1381CF952F9B196D00ED50E1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1381CFAF2F9B196E00ED50E1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1381CFB92F9B196E00ED50E1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1381CFC52F9B196E00ED50E1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1381CF932F9B196D00ED50E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1381CFAD2F9B196E00ED50E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1381CFB72F9B196E00ED50E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1381CFC32F9B196E00ED50E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1381CFB32F9B196E00ED50E1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1381CF962F9B196D00ED50E1 /* CodeforcesAssist */;
+			targetProxy = 1381CFB22F9B196E00ED50E1 /* PBXContainerItemProxy */;
+		};
+		1381CFBD2F9B196E00ED50E1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1381CF962F9B196D00ED50E1 /* CodeforcesAssist */;
+			targetProxy = 1381CFBC2F9B196E00ED50E1 /* PBXContainerItemProxy */;
+		};
+		1381CFCA2F9B196E00ED50E1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1381CFC62F9B196E00ED50E1 /* CodeforcesAssist Extension */;
+			targetProxy = 1381CFC92F9B196E00ED50E1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1381CFE22F9B196E00ED50E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4R4PJK8UFG;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "CodeforcesAssist Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "CodeforcesAssist Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = alonso284.CodeforcesAssist.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1381CFE32F9B196E00ED50E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4R4PJK8UFG;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "CodeforcesAssist Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "CodeforcesAssist Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = alonso284.CodeforcesAssist.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		1381CFE42F9B196E00ED50E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4R4PJK8UFG;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1381CFE52F9B196E00ED50E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 4R4PJK8UFG;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		1381CFE82F9B196E00ED50E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4R4PJK8UFG;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = CodeforcesAssist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = alonso284.CodeforcesAssist;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1381CFE92F9B196E00ED50E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4R4PJK8UFG;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = CodeforcesAssist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = alonso284.CodeforcesAssist;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		1381CFEB2F9B196E00ED50E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4R4PJK8UFG;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = alonso284.CodeforcesAssistTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CodeforcesAssist.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CodeforcesAssist";
+			};
+			name = Debug;
+		};
+		1381CFEC2F9B196E00ED50E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4R4PJK8UFG;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = alonso284.CodeforcesAssistTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CodeforcesAssist.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CodeforcesAssist";
+			};
+			name = Release;
+		};
+		1381CFEE2F9B196E00ED50E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4R4PJK8UFG;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = alonso284.CodeforcesAssistUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = CodeforcesAssist;
+			};
+			name = Debug;
+		};
+		1381CFEF2F9B196E00ED50E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4R4PJK8UFG;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = alonso284.CodeforcesAssistUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = CodeforcesAssist;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1381CF922F9B196D00ED50E1 /* Build configuration list for PBXProject "CodeforcesAssist" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1381CFE42F9B196E00ED50E1 /* Debug */,
+				1381CFE52F9B196E00ED50E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1381CFE12F9B196E00ED50E1 /* Build configuration list for PBXNativeTarget "CodeforcesAssist Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1381CFE22F9B196E00ED50E1 /* Debug */,
+				1381CFE32F9B196E00ED50E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1381CFE72F9B196E00ED50E1 /* Build configuration list for PBXNativeTarget "CodeforcesAssist" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1381CFE82F9B196E00ED50E1 /* Debug */,
+				1381CFE92F9B196E00ED50E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1381CFEA2F9B196E00ED50E1 /* Build configuration list for PBXNativeTarget "CodeforcesAssistTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1381CFEB2F9B196E00ED50E1 /* Debug */,
+				1381CFEC2F9B196E00ED50E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1381CFED2F9B196E00ED50E1 /* Build configuration list for PBXNativeTarget "CodeforcesAssistUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1381CFEE2F9B196E00ED50E1 /* Debug */,
+				1381CFEF2F9B196E00ED50E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		13A1B0012FA9E00000000001 /* XCRemoteSwiftPackageReference "CodeforcesSwiftSDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/alonso284/CodeforcesSwiftSDK";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		13A1B0022FA9E00000000002 /* Codeforces */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 13A1B0012FA9E00000000001 /* XCRemoteSwiftPackageReference "CodeforcesSwiftSDK" */;
+			productName = Codeforces;
+		};
+		13A1B0032FA9E00000000003 /* Codeforces */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 13A1B0012FA9E00000000001 /* XCRemoteSwiftPackageReference "CodeforcesSwiftSDK" */;
+			productName = Codeforces;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1381CF8F2F9B196D00ED50E1 /* Project object */;
+}

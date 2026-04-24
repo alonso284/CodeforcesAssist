@@ -1,0 +1,15 @@
+{
+  "originHash" : "2bfadd2a749c3b70308572b12c01f480fff14e872dd71998c28d563eb36fa4c3",
+  "pins" : [
+    {
+      "identity" : "codeforcesswiftsdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/alonso284/CodeforcesSwiftSDK.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "3692011c3ddc0f643c2cf4e0e845bc02214820e7"
+      }
+    }
+  ],
+  "version" : 3
+}
